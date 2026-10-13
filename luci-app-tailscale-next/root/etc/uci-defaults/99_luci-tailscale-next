@@ -1,0 +1,4 @@
+#!/bin/sh
+rm -f /tmp/luci-indexcache* /tmp/luci-modulecache/* 2>/dev/null
+[ -x /etc/init.d/rpcd ] && pidof rpcd >/dev/null 2>&1 && /etc/init.d/rpcd restart >/dev/null 2>&1
+exit 0
